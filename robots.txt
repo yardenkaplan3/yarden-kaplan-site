@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yardenkaplan.co.il/sitemap.xml
