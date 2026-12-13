@@ -126,6 +126,25 @@ p{margin:0}
 .quote .btn{margin-top:26px}
 @media(max-width:700px){.duo,.quote{grid-template-columns:1fr}.strip{grid-template-columns:1fr 1fr}}
 </style>
+<style>
+.hcat{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;padding-block:22px 26px}
+.hcat a{display:block;text-align:center;text-decoration:none;color:var(--clay)}
+.hcat img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;margin-bottom:8px;transition:opacity .3s}
+.hcat a:hover img{opacity:.85}
+.hcat b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.hcat span{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:2px}
+@media(max-width:900px){.hcat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-inline:18px;-webkit-overflow-scrolling:touch}.hcat a{flex:0 0 27vw;scroll-snap-align:start}}
+</style>
+ <nav class="hcat wrap" aria-label="קטגוריות באתר">
+  <a href="#gallery"><img src="img/feat-kiss.jpg" alt="" loading="eager"><b>גלריה</b><span>דוקו ופיין ארט</span></a>
+  <a href="#about"><img src="img/new39.jpg" alt="" loading="eager"><b>אודות</b><span>מי אני ואיך אני מצלמת</span></a>
+  <a href="#reviews"><img src="img/new38.jpg" alt="" loading="eager"><b>המלצות</b><span>מה הלקוחות אומרים</span></a>
+  <a href="#packages"><img src="img/new37.jpg" alt="" loading="eager"><b>חבילות ומחירים</b><span>דוקו ופיין ארט</span></a>
+  <a href="#faq"><img src="img/doco36.jpg" alt="" loading="eager"><b>שאלות ותשובות</b><span>כל מה שרציתם לדעת</span></a>
+  <a href="#photographers"><img src="img/luma2.jpg" alt="" loading="eager"><b>לצלמים</b><span>מנטורינג וסדנאות</span></a>
+  <a href="#blog"><img src="img/blog/gali-jump.jpg" alt="" loading="eager"><b>בלוג</b><span>סיפורים מאחורי הצילומים</span></a>
+  <a href="#contact"><img src="img/doco47.jpg" alt="" loading="eager"><b>צרו קשר</b><span>לשריון תאריך</span></a>
+ </nav>
  <div class="hero">
   <img src="img/hero.jpg" alt="ילדה מחבקת את בטן ההריון של אמא באור שקיעה">
   <div class="in">
@@ -521,7 +540,7 @@ p{margin:0}
    <div>
     <div class="en">LUMA Academy · People · Places · Stories</div>
     <h2>LUMA Academy</h2>
-    <p>אקדמיה לצילום שהקמתי יחד עם נטלי דבח. סדנאות וקורסים בצילומי ילדים, משפחה והריון, לכל הרמות.</p>
+    <p>אקדמיה לצילום. סדנאות וקורסים בצילומי ילדים, משפחה והריון, לכל הרמות.</p>
     <p>כל סדנה מלווה במגזין LUMA, עם פרקי תאוריה על צבע, לוקיישן, מיתוג ותמחור.</p>
     <a class="btn" href="#contact" data-pkg="סדנאות LUMA">לסדנאות הקרובות</a>
    </div>
