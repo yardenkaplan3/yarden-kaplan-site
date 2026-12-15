@@ -82,6 +82,8 @@ def main():
     # pages share styles that were written inside other pages: collect every
     # section <style> into the head (same cascade order as the one-page site)
     css = []
+    for a, b in zip(secs, secs[1:]):  # styles that sit between two sections
+        css += re.findall(r'<style>.*?</style>', src[a.end():b.start()], re.S)
     for k in sections:
         css += re.findall(r'<style>.*?</style>', sections[k], re.S)
         sections[k] = re.sub(r'<style>.*?</style>\n?', '', sections[k], flags=re.S)
