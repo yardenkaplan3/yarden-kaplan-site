@@ -1036,6 +1036,41 @@ p{margin:0}
   <p class="lp-areas">מצלמת בהרצליה, רעננה, כפר סבא, הוד השרון, נתניה, חדרה, פרדס חנה־כרכור, קיסריה, בנימינה וזכרון יעקב.</p>
  </div>
 </section>
+<section class="page" id="privacy">
+<style>
+.legal{max-width:780px;margin-inline:auto;padding-bottom:clamp(50px,7vw,100px)}
+.legal h2{font-size:clamp(25px,3vw,30px);margin:34px 0 10px}
+.legal p,.legal li{color:var(--muted)}
+.legal p+p{margin-top:12px}
+.legal ul{padding-inline-start:22px;margin:10px 0 0}
+.legal a{color:var(--ember)}
+.legal .upd{font-size:15px;margin-bottom:8px}
+</style>
+ <div class="wrap phead">
+  <div class="en">Privacy &amp; Cookies</div>
+  <h1>מדיניות פרטיות ועוגיות</h1>
+ </div>
+ <div class="wrap legal">
+  <p class="upd">עודכן לאחרונה: דצמבר 2026</p>
+  <p>האתר yardenkaplan.co.il שייך לירדן קפלן, צלמת הריון, משפחה וילדים (להלן "אני"). חשוב לי שתדעו איזה מידע נאסף כשאתם גולשים באתר, למה הוא משמש ומה הזכויות שלכם.</p>
+  <h2>איזה מידע נאסף</h2>
+  <ul>
+   <li><b>מידע שאתם שולחים לי:</b> כשאתם פונים אליי בוואטסאפ, בטלפון או באינסטגרם, אני מקבלת את הפרטים שבחרתם לשתף, כמו שם, מספר טלפון ותוכן ההודעה. אני משתמשת בהם רק כדי לחזור אליכם ולתאם צילומים.</li>
+   <li><b>נתוני גלישה אנונימיים:</b> רק אם אישרתם עוגיות סטטיסטיקה, האתר משתמש ב־Microsoft Clarity כדי להבין איך משתמשים באתר: כמה מבקרים נכנסים, מאילו עמודים, מאיזה מכשיר, כמה זמן נשארים, איפה לוחצים וגוללים. המידע לא כולל את השם שלכם ולא מזהה אתכם אישית.</li>
+  </ul>
+  <h2>עוגיות (Cookies)</h2>
+  <p>עוגיות הן קבצים קטנים שנשמרים בדפדפן. באתר יש שני סוגים:</p>
+  <ul>
+   <li><b>הכרחיות:</b> שומרות את הבחירה שלכם לגבי עוגיות, כדי שהבאנר לא יקפוץ בכל כניסה.</li>
+   <li><b>סטטיסטיקה (Microsoft Clarity):</b> נטענות רק אחרי שאישרתם. הן עוזרות לי לשפר את האתר. מידע על האופן שבו Microsoft מטפלת בנתונים זמין <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">במדיניות הפרטיות של Microsoft</a>.</li>
+  </ul>
+  <p>אפשר לשנות את הבחירה בכל רגע דרך הקישור <a href="#" data-cookie-settings>הגדרות עוגיות</a> שבתחתית כל עמוד, או למחוק עוגיות בהגדרות הדפדפן.</p>
+  <h2>שיתוף מידע</h2>
+  <p>אני לא מוכרת ולא משכירה מידע. האתר מאוחסן אצל Netlify, ונתוני הסטטיסטיקה מעובדים אצל Microsoft, וייתכן שהמידע יישמר בשרתים מחוץ לישראל.</p>
+  <h2>הזכויות שלכם</h2>
+  <p>אתם רשאים לבקש לעיין במידע שיש לי עליכם, לתקן אותו או למחוק אותו. לכל שאלה או בקשה בנושא פרטיות אפשר לפנות אליי בוואטסאפ <a href="https://wa.me/972526220060" target="_blank" rel="noopener">052-6220060</a>.</p>
+ </div>
+</section>
 </main>
 
 <style>
@@ -1045,6 +1080,13 @@ footer img{height:130px;width:auto;margin:0 auto 20px}
 .fnav a{text-decoration:none;color:var(--sand)}
 .areas{max-width:820px;margin:0 auto 22px;color:#9C8670;line-height:2}
 .areas b{color:var(--sand);font-weight:600}
+.flegal{margin-top:10px;font-size:14px}.flegal a{color:#9C8670}
+.ck{position:fixed;inset-inline:12px;bottom:12px;z-index:200;max-width:620px;margin-inline:auto;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 40px rgba(46,34,27,.22);padding:18px 20px;font-size:15px;line-height:1.6}
+.ck[hidden]{display:none}
+.ck a{color:var(--ember)}
+.ck-b{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.ck-b .btn{flex:1 1 140px;padding:11px 18px;font-size:15px}
+.ck-b .ghost{color:var(--clay)}
 </style>
 <footer>
  <img src="img/logo-light.png" alt="Yarden Kaplan Photography" width="976" height="761" loading="lazy">
@@ -1052,7 +1094,12 @@ footer img{height:130px;width:auto;margin:0 auto 20px}
  <nav class="fnav"><a href="#home">בית</a><a href="#gallery">גלריה</a><a href="#about">אודות</a><a href="#reviews">המלצות</a><a href="#packages">חבילות ומחירים</a><a href="#faq">שאלות ותשובות</a><a href="#photographers">לצלמים</a><a href="#blog">בלוג</a><a href="#contact">צרו קשר</a></nav>
  <p class="areas"><b>אזורי צילום:</b> הרצליה · רעננה · כפר סבא · הוד השרון · נתניה · חדרה · פרדס חנה-כרכור · קיסריה · בנימינה · זכרון יעקב</p>
  <p>© ירדן קפלן פוטוגרפי · <a href="https://www.instagram.com/yarden_kaplan_photography/" target="_blank" rel="noopener" style="color:var(--sand)">Instagram</a></p>
+ <p class="flegal"><a href="#privacy">מדיניות פרטיות</a> · <a href="#" data-cookie-settings>הגדרות עוגיות</a></p>
 </footer>
+<div class="ck" id="ck" role="dialog" aria-label="הסכמה לעוגיות" hidden>
+ <p>האתר משתמש בעוגיות כדי לשמור את ההעדפות שלכם, ובאישורכם גם כדי למדוד באופן אנונימי איך משתמשים בו ולשפר אותו. <a href="#privacy">למדיניות הפרטיות</a></p>
+ <div class="ck-b"><button class="btn" id="ckYes" type="button">מאשר/ת</button><button class="btn ghost" id="ckNo" type="button">רק הכרחיות</button></div>
+</div>
 
 <script>
 {
@@ -1143,6 +1190,26 @@ document.querySelectorAll('.share').forEach(box=>{
   });
   box.querySelector('.sh-copy').addEventListener('click',async()=>say(await copy()?'הקישור הועתק':'לא הצלחתי להעתיק, נסו שוב'));
 });
+}
+</script>
+<script>
+{
+/* Microsoft Clarity: paste the Project ID between the quotes. Nothing loads until a visitor accepts. */
+const CLARITY_ID='';
+const KEY='yk-consent',ck=document.getElementById('ck');
+const get=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
+const set=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
+let loaded=false;
+function loadClarity(){
+  if(loaded||!CLARITY_ID)return;loaded=true;
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script",CLARITY_ID);
+  window.clarity('consent');
+}
+function choose(v){set(v);ck.hidden=true;if(v==='yes')loadClarity();else if(loaded){location.reload()}}
+document.getElementById('ckYes').addEventListener('click',()=>choose('yes'));
+document.getElementById('ckNo').addEventListener('click',()=>choose('no'));
+document.querySelectorAll('[data-cookie-settings]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();ck.hidden=false;document.getElementById('ckYes').focus()}));
+const c=get();if(c==='yes')loadClarity();else if(!c)ck.hidden=false;
 }
 </script>
 </body>
