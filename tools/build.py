@@ -48,6 +48,8 @@ PAGES = {
 CRUMB = {'home': 'בית', 'pregnancy': 'צילומי הריון', 'family': 'צילומי משפחה', 'kids': 'צילומי ילדים',
          'gallery': 'גלריה', 'about': 'אודות', 'reviews': 'המלצות', 'packages': 'חבילות ומחירים',
          'faq': 'שאלות ותשובות', 'photographers': 'לצלמים', 'blog': 'בלוג', 'contact': 'צרו קשר', 'privacy': 'מדיניות פרטיות'}
+# stand-alone pages with their own design: source file -> path. Copied as is.
+STANDALONE = {'src/workshop.html': '/workshop/'}
 LINKS = {k: v[0] for k, v in PAGES.items()}
 LINKS['fineart'] = '/gallery/#fineart'
 
@@ -157,6 +159,11 @@ def main():
     for pid, (path, *_ ) in PAGES.items():
         pr = '1.0' if pid == 'home' else '0.9' if pid in ('pregnancy', 'family', 'kids', 'packages') else '0.7'
         sm.append(f'  <url><loc>{SITE}{path}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>')
+    for f, path in STANDALONE.items():
+        out = os.path.join(ROOT, path.strip('/'), 'index.html')
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, 'w', encoding='utf-8').write(open(os.path.join(ROOT, f), encoding='utf-8').read())
+        sm.append(f'  <url><loc>{SITE}{path}</loc><lastmod>{today}</lastmod><priority>0.9</priority></url>')
     sm.append('</urlset>')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
     open(os.path.join(ROOT, '404.html'), 'w').write('<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/"><title>ירדן קפלן</title></head><body><a href="/">לעמוד הבית</a></body></html>\n')
