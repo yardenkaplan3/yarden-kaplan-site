@@ -40,6 +40,7 @@ section{padding:44px max(5vw,20px)}.w{max-width:1080px;margin:auto}.col{max-widt
 <style>
 .hero{text-align:center;padding:26px max(5vw,20px) 0}.hero .logo{width:190px;margin:0 auto 34px}
 h1{font-size:44px;line-height:1.05}.hero .sub{margin:8px 0 22px}.when{max-width:290px;margin:26px auto 28px;border-bottom:1px solid var(--line)}.when div{padding:13px 0;border-top:1px solid var(--line)}.when dt{font-size:15px}.when dd{margin:0;font:400 25px/1.25 Bellefair,"Frank Ruhl Libre",Georgia,serif;color:var(--clay)}.when dd span{display:block;font:400 15px/1.6 Assistant,Heebo,Arial,sans-serif;color:var(--text)}
+.cost{max-width:340px;margin:0 auto 28px;border:1px solid var(--taupe);background:var(--paper);text-align:center}.cost p{margin:0;padding:14px 14px 12px;line-height:1.5}.cost p span{display:block;font:400 36px/1.15 Bellefair,"Frank Ruhl Libre",Georgia,serif;color:var(--clay)}.cost strong{display:block;padding:12px 10px;background:var(--clay);color:var(--paper);font:400 25px/1.25 Bellefair,"Frank Ruhl Libre",Georgia,serif}.det .cost{max-width:none;margin:28px 0 0}.det .cost strong{font-size:27px;padding:16px 10px}.join .cost{max-width:none;margin:22px 0 0}
 .hero .pic{margin-top:34px}.hero .pic img{width:100%}
 @media(min-width:820px){.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:0 5vw;max-width:1180px;margin:auto;padding-top:44px;align-items:center}
 .hero .txt{grid-area:1/1;align-self:end}.hero .go{grid-area:2/1;align-self:start}.hero .pic{grid-area:1/2/3/3;margin:0}.hero .logo{width:250px;margin-bottom:46px}h1{font-size:68px}.hero .sub{font-size:18px}}
@@ -47,7 +48,7 @@ h1{font-size:44px;line-height:1.05}.hero .sub{margin:8px 0 22px}.when{max-width:
 <header class="hero">
   <div class="txt"><img class="logo" src="/workshop/img/logo-dark.png" width="976" height="761" alt="Yarden Kaplan Photography, Earth. Between. Us.">
     <h1>ליצור עולם</h1><p class="sub">סדנת פיין ארט של יומיים עם ירדן קפלן</p></div>
-  <div class="go"><!-- תאריך הסדנה: להחליף כאן, וב"מתי ואיפה" --><dl class="when"><div><dt>יום צילום</dt><dd>חמישי, 18.3<span>9:00 עד אחרי השקיעה</span></dd></div><div><dt>יום עריכה</dt><dd>שישי, 19.3<span>9:00 עד 13:30</span></dd></div></dl><a class="btn" href="#join">אני רוצה להיות שם</a></div>
+  <div class="go"><!-- תאריך הסדנה: להחליף כאן, וב"מתי ואיפה" --><dl class="when"><div><dt>יום צילום</dt><dd>חמישי, 18.3<span>9:00 עד אחרי השקיעה</span></dd></div><div><dt>יום עריכה</dt><dd>שישי, 19.3<span>9:00 עד 13:30</span></dd></div></dl><div class="cost"><p><span>2,970 ₪</span>הרשמה מוקדמת, עד 14.1</p><strong>ניתן לחלק עד 12 תשלומים</strong></div><a class="btn" href="#join">אני רוצה להיות שם</a></div>
   <div class="pic"><img src="/workshop/img/hen.jpg" width="1080" height="1350" alt="ילדה עטופה בצעיף ותרנגולת יושבות בסירת עץ על המים"></div>
 </header>
 
@@ -187,8 +188,9 @@ dialog .bar{position:absolute;bottom:18px;inset-inline:0;display:flex;justify-co
       <div><dt>תאריך</dt><dd><span class="big">יום חמישי, 18.3.2027</span><small>יום הצילום</small><span class="big two">יום שישי, 19.3.2027</span><small>יום העריכה</small></dd></div>
       <div><dt>מיקום</dt><dd><span class="big">יום הצילום יתקיים בטבע</span><small>המיקום המדויק יישלח לנרשמות.</small></dd></div>
       <div><dt>שעות</dt><dd><span class="big">9:00 עד אחרי השקיעה</span><small>יום הצילום</small><span class="big two">9:00 עד 13:30</span><small>יום העריכה</small></dd></div>
-      <div><dt>מחיר</dt><dd><span class="big">2,970 ₪</span><small>הרשמה מוקדמת, עד 14.1</small><span class="big two">3,500 ₪</span><small>הרשמה מאוחרת, החל מ-15.1</small><small class="pay">אפשר לשלם בעד 12 תשלומים.</small></dd></div>
+      <div><dt>מחיר</dt><dd><span class="big">2,970 ₪</span><small>הרשמה מוקדמת, עד 14.1</small><span class="big two">3,500 ₪</span><small>הרשמה מאוחרת, החל מ-15.1</small></dd></div>
     </dl>
+  <div class="cost"><strong>ניתן לחלק עד 12 תשלומים</strong></div>
 </div></section>
 
 <style>
@@ -200,6 +202,7 @@ footer{background:var(--clay);color:var(--sand);text-align:center;padding:48px 2
 </style>
 <section class="paper join" id="join"><div class="col"><h2>אני רוצה להיות שם</h2>
       <p>השאירי פרטים ואחזור אלייך בוואטסאפ. הפנייה לא מחייבת.</p>
+      <div class="cost"><p><span>2,970 ₪</span>הרשמה מוקדמת, עד 14.1<br>החל מ-15.1: 3,500 ₪</p><strong>ניתן לחלק עד 12 תשלומים</strong></div>
       <form id="form" novalidate>
         <label>שם מלא<input id="name" autocomplete="name"></label>
         <p id="err" role="alert"></p>
@@ -210,7 +213,7 @@ footer{background:var(--clay);color:var(--sand);text-align:center;padding:48px 2
           <p class="note">ביט לא נפתח? אפשר להעביר גם למספר <bdi>052-6220060</bdi></p>
           <button class="btn ghost" id="copy" type="button">העתקת המספר</button>
         </div>
-        <a class="btn ghost" id="inst" href="https://wa.me/972526220060" target="_blank" rel="noopener">אני רוצה לשלם בתשלומים</a>
+        <a class="btn ghost" id="inst" href="https://wa.me/972526220060" target="_blank" rel="noopener">אני רוצה לחלק עד 12 תשלומים</a>
         <a class="btn ghost" id="chat" href="https://wa.me/972526220060" target="_blank" rel="noopener">לשיחה איתי בוואטסאפ</a>
       </form>
       <p class="tiny">הכפתור פותח את ביט, בשם ירדן נובק. המקדמה אינה מוחזרת, למעט ביטול בתוך 14 יום מיום התשלום, בהתאם לחוק הגנת הצרכן.</p></div></section>
@@ -240,7 +243,7 @@ lb.addEventListener("touchend",e=>{if(x0===null)return;const d=e.changedTouches[
 const wa=t=>"https://wa.me/972526220060?text="+encodeURIComponent(t),nm=()=>$("name").value.trim();
 const link=()=>{const n=nm(),hi=n?`היי ירדן, אני ${n}. `:"היי ירדן, ";
 $("paid").href=wa(hi+"העברתי מקדמה של 1,000 ₪ בביט לסדנה ״ליצור עולם״. מצרפת אישור.");
-$("inst").href=wa(hi+"אני רוצה להירשם לסדנה ״ליצור עולם״ ולשלם בתשלומים.");
+$("inst").href=wa(hi+"אני רוצה להירשם לסדנה ״ליצור עולם״ ולחלק את התשלום עד 12 תשלומים.");
 $("chat").href=wa(hi+"אשמח לשמוע עוד על הסדנה ״ליצור עולם״.")};link();
 const need=e=>{link();if(nm())return true;e.preventDefault();$("err").textContent="חסר השם שלך";$("name").focus();return false};
 $("form").addEventListener("input",()=>{link();if(nm())$("err").textContent=""});
