@@ -68,7 +68,8 @@ BUSINESS = {
    {"@type": "Offer", "name": "צילומי דוקו · שעה", "price": "2500", "priceCurrency": "ILS"},
    {"@type": "Offer", "name": "צילומי דוקו · שעה וחצי", "price": "3000", "priceCurrency": "ILS"},
    {"@type": "Offer", "name": "פיין ארט · חבילה קלאסית", "price": "2500", "priceCurrency": "ILS"},
-   {"@type": "Offer", "name": "פיין ארט · חבילת פרימיום", "price": "3000", "priceCurrency": "ILS"}]},
+   {"@type": "Offer", "name": "פיין ארט · חבילת פרימיום", "price": "3000", "priceCurrency": "ILS"},
+   {"@type": "Offer", "name": "צילומי לידה · ניתוח קיסרי", "price": "3000", "priceCurrency": "ILS"}]},
  "sameAs": ["https://www.instagram.com/yarden_kaplan_photography/"]
 }
 
