@@ -58,7 +58,7 @@ BUSINESS = {
  "name": "Yarden Kaplan Photography", "alternateName": ["ירדן קפלן", "ירדן קפלן צלמת"],
  "url": SITE + "/", "logo": SITE + "/img/logo-dark.png", "image": SITE + "/img/hero.jpg",
  "description": "צלמת הריון, משפחה וילדים בשרון. צילומי דוקו ופיין ארט בים, בטבע ובבית.",
- "telephone": "+972-52-622-0060", "priceRange": "₪2,500–₪3,000",
+ "telephone": "+972-52-622-0060", "priceRange": "₪2,500–₪5,500",
  "areaServed": ["הרצליה", "רעננה", "כפר סבא", "הוד השרון", "נתניה", "חדרה", "פרדס חנה-כרכור", "קיסריה", "בנימינה", "זכרון יעקב", "השרון"],
  "address": {"@type": "PostalAddress", "addressLocality": "פרדס חנה-כרכור", "addressCountry": "IL"},
  "founder": {"@type": "Person", "name": "ירדן קפלן", "alternateName": "Yarden Kaplan", "jobTitle": "צלמת הריון, משפחה וילדים",
@@ -69,7 +69,8 @@ BUSINESS = {
    {"@type": "Offer", "name": "צילומי דוקו · שעה וחצי", "price": "3000", "priceCurrency": "ILS"},
    {"@type": "Offer", "name": "פיין ארט · חבילה קלאסית", "price": "2500", "priceCurrency": "ILS"},
    {"@type": "Offer", "name": "פיין ארט · חבילת פרימיום", "price": "3000", "priceCurrency": "ILS"},
-   {"@type": "Offer", "name": "צילומי לידה · ניתוח קיסרי", "price": "3000", "priceCurrency": "ILS"}]},
+   {"@type": "Offer", "name": "צילומי לידה · לידה טבעית", "price": "5500", "priceCurrency": "ILS"},
+   {"@type": "Offer", "name": "צילומי לידה · ניתוח קיסרי", "price": "3500", "priceCurrency": "ILS"}]},
  "sameAs": ["https://www.instagram.com/yarden_kaplan_photography/"]
 }
 
