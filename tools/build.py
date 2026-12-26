@@ -49,7 +49,7 @@ CRUMB = {'home': 'בית', 'pregnancy': 'צילומי הריון', 'family': 'צ
          'gallery': 'גלריה', 'about': 'אודות', 'reviews': 'המלצות', 'packages': 'חבילות ומחירים',
          'faq': 'שאלות ותשובות', 'photographers': 'לצלמים', 'blog': 'בלוג', 'contact': 'צרו קשר', 'privacy': 'מדיניות פרטיות'}
 # stand-alone pages with their own design: source file -> path. Copied as is.
-STANDALONE = {'src/workshop.html': '/workshop/'}
+STANDALONE = {'src/workshop.html': '/workshop/', 'src/workshop-en.html': '/workshop/en/'}
 LINKS = {k: v[0] for k, v in PAGES.items()}
 LINKS['fineart'] = '/gallery/#fineart'
 

@@ -6,3 +6,4 @@
 - Netlify publishes the repo root on every push to main. No build step runs on Netlify.
 - The site is in Hebrew (RTL). Talk to Yarden in Hebrew.
 - The workshop page (/workshop/, "ליצור עולם") is stand-alone: edit **src/workshop.html**, photos in workshop/img/, then run the build. It is listed in `STANDALONE` in tools/build.py.
+- **src/workshop-en.html** is the English version of the workshop page (/workshop/en/). When dates, prices or terms change in src/workshop.html, change them there too.
